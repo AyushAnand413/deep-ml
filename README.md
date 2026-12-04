@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**137** solved · 98 problems · 9 labs · 30 math
+**138** solved · 98 problems · 9 labs · 30 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -159,6 +159,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Solving Linear Systems](https://www.deep-ml.com/math-problems/13) | medium | 2026-09-21 | [solution](math/0013-solving-linear-systems) |
 | [Variance Preservation and He/Glorot Scaling](https://www.deep-ml.com/math-problems/131) | medium | 2026-10-22 | [solution](math/0131-variance-preservation-and-he-glorot-scaling) |
 | [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-09-19 | [solution](math/0008-vector-norms-and-linear-independence) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Smooth the noise](https://www.deep-ml.com/intuition/smooth-the-noise) | easy | 2026-12-04 | [solution](intuition/smooth-the-noise-smooth-the-noise) |
 
 ---
 
