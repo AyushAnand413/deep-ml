@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:43:35.557Z",
+  "generated_at": "2026-12-11T05:32:20.729Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1916,6 +1916,17 @@
       "last_pushed_at": "2026-12-06T09:43:33.986Z",
       "language": "python",
       "lines": 71
+    },
+    "math:117": {
+      "kind": "math",
+      "id": "117",
+      "title": "Recurrent Networks, Weight Sharing and Vanishing Gradients",
+      "difficulty": "hard",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/117",
+      "path": "math/0117-recurrent-networks-weight-sharing-and-vanishing-gradients",
+      "first_solved_at": "2026-12-11T05:32:19.975Z",
+      "last_pushed_at": "2026-12-11T05:32:19.975Z"
     }
   }
 }
