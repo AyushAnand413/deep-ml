@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**156** solved · 106 problems · 10 labs · 32 math · 8 intuition
+**157** solved · 106 problems · 10 labs · 32 math · 9 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -183,6 +183,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Same step, smaller batches](https://www.deep-ml.com/intuition/same-step-smaller-batches) | easy | 2026-12-06 | [solution](intuition/same-step-smaller-batches-same-step-smaller-batches) |
 | [Smooth the noise](https://www.deep-ml.com/intuition/smooth-the-noise) | easy | 2026-12-04 | [solution](intuition/smooth-the-noise-smooth-the-noise) |
 | [The ball keeps rolling](https://www.deep-ml.com/intuition/ball-keeps-rolling) | easy | 2026-12-04 | [solution](intuition/ball-keeps-rolling-the-ball-keeps-rolling) |
+| [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-11 | [solution](intuition/walk-downhill-walk-downhill) |
 
 ---
 
