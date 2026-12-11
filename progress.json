@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:32:20.729Z",
+  "generated_at": "2026-12-11T05:47:10.934Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1927,6 +1927,17 @@
       "path": "math/0117-recurrent-networks-weight-sharing-and-vanishing-gradients",
       "first_solved_at": "2026-12-11T05:32:19.975Z",
       "last_pushed_at": "2026-12-11T05:32:19.975Z"
+    },
+    "math:158": {
+      "kind": "math",
+      "id": "158",
+      "title": "The Constant Error Carousel and Why Gates Are Needed",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/158",
+      "path": "math/0158-the-constant-error-carousel-and-why-gates-are-needed",
+      "first_solved_at": "2026-12-11T05:47:10.208Z",
+      "last_pushed_at": "2026-12-11T05:47:10.208Z"
     }
   }
 }
